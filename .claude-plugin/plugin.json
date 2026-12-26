@@ -1,0 +1,7 @@
+{
+  "name": "swiss-tech",
+  "version": "0.1.0",
+  "description": "Checks a website for legal risks under Swiss law and fixes them in the code",
+  "repository": "https://github.com/A1eeee/swiss-tech-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "swiss-tech-skills",
+  "owner": { "name": "A1eeee" },
+  "description": "AI skills for people who build websites and apps in Switzerland",
+  "plugins": [
+    {
+      "name": "swiss-tech",
+      "source": "./",
+      "description": "Checks a website for legal risks under Swiss law and fixes them in the code"
+    }
+  ]
+}
